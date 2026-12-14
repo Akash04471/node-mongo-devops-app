@@ -45,6 +45,14 @@ app.get('/health', (req, res) => {
   });
 });
 
+app.get('/api/info', (req, res) => {
+  res.json({
+    app: 'node-mongo-devops-app',
+    nodeVersion: process.version,
+    uptimeSeconds: Math.floor(process.uptime())
+  });
+});
+
 app.get('/api/items', async (req, res) => {
   try {
     const items = await Item.find().sort({ createdAt: -1 });
