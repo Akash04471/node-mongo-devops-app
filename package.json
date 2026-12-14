@@ -1,0 +1,15 @@
+{
+  "name": "node-mongo-devops-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js web application with MongoDB, Docker Compose, and GitHub Actions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node --check server.js && echo \"Build check passed successfully\"",
+    "test": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
